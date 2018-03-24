@@ -7,7 +7,7 @@ After cloning the repository, we first have to install the following dependencie
 This can be done easily by using the [scoop package manager](https://github.com/lukesampson/scoop).
 To install scoop, run the following commands:
 
-```psh
+```powershell
 set-executionpolicy remotesigned -s currentuser
 iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
 ```
