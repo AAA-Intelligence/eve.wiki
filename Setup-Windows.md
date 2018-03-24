@@ -28,3 +28,10 @@ Last but not least, the pattern model has to be trained by running the following
 ```powershell
 python -m bot train-patterns
 ```
+
+----
+
+Missing:
+- Setup GOPATH
+- Install Go dependencies
+- Repository has to be cloned to `$GOPATH/src/github.com/AAA-Intelligence/eve`
