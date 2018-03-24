@@ -14,17 +14,17 @@ iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
 
 After scoop has been installed, the dependencies can be installed as follows:
 
-```psh
+```powershell
 scoop install go python make
 ```
 
 With these in place, we can install the Python dependencies by running the following commands in the root of the repository:
 
-```psh
+```powershell
 pip install -r bot\requirements.txt
 ```
 Last but not least, the pattern model has to be trained by running the following command:
 
-```psh
+```powershell
 python -m bot train-patterns
 ```
