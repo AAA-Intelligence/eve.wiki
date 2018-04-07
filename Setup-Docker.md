@@ -1,8 +1,8 @@
 Requirements:
-- [git](https://git-scm.com/) must be installed
-- trained models must exist in eve/bot/models (see [Training the models](Training-the-models) for further information)
+- A local copy of EVE
+- Trained models must exist in eve/bot/models (see [Training the models](Training-the-models) for further information)
 
-To setup and run EVE using Docker, first install Docker for your platform [as described in the Docker guidelines](https://docs.docker.com/install/). Then clone the repository using git, cd into the repository directory and build the Docker image with:
+To setup and run EVE using Docker, first install Docker for your platform [as described in the Docker guidelines](https://docs.docker.com/install/). Then cd into the EVE directory and build the Docker image with:
 
 ```sh
 docker build -t eve .
