@@ -16,4 +16,6 @@ Last but not least, the pattern model has to be trained by running the following
 ```terminal
 python3 -m bot train-patterns
 python3 -m bot train-sentiments
+sqlite3 eve.sqlite < db/createNames.sql
+sqlite3 eve.sqlite < db/createNames.sql
 ```
