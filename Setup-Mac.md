@@ -6,11 +6,6 @@ After cloning the repository, we first have to install the following dependencie
 
 This can be done easily by using the terminal.
 
-```terminal
-sqlite3 eve.sqlite < db/db-script.sql
-sqlite3 eve.sqlite < db/createNames.sql
-```
-
 
 With these in place, we can install the Python dependencies by running the following commands in the root of the repository:
 
@@ -18,9 +13,27 @@ With these in place, we can install the Python dependencies by running the follo
 ```terminal
 pip3 install -r bot\requirements.txt
 ```
+
+Then we have to create the database with the following commands:
+
+
+```terminal
+sqlite3 eve.sqlite < db/db-script.sql
+sqlite3 eve.sqlite < db/createNames.sql
+```
+
+
 Last but not least, the pattern model has to be trained by running the following command:
 
 ```terminal
 python3 -m bot train-patterns
 python3 -m bot train-sentiments
 ```
+
+You can build our project with:
+
+```terminal
+sudo make
+```
+
+Then go to "http://localhost:8080/register" and have fun!
