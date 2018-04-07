@@ -24,7 +24,7 @@ sqlite3 eve.sqlite < db/db-script.sql
 sqlite3 eve.sqlite < db/createNames.sql
 ```
 
-
+### Train the tensorflow models
 Last but not least, the pattern model has to be trained by running the following command:
 
 ```terminal
