@@ -1,3 +1,4 @@
+### Repositories
 After cloning the repository, we first have to install the following dependencies:
 
 - Go 1.10 or newer
@@ -14,6 +15,7 @@ With these in place, we can install the Python dependencies by running the follo
 pip3 install -r bot\requirements.txt
 ```
 
+### Database
 Then we have to create the database with the following commands:
 
 
@@ -30,10 +32,11 @@ python3 -m bot train-patterns
 python3 -m bot train-sentiments
 ```
 
+### Build and Compile
 You can build our project with:
 
 ```terminal
 sudo make
 ```
-
+### Test
 Then go to "http://localhost:8080/register" and have fun!
