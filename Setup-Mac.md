@@ -37,6 +37,7 @@ python3 -m bot train-sentiments
 You can build our project with:
 
 ```terminal
+sudo make dips
 sudo make
 ```
 ### Test
