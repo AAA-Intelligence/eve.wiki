@@ -22,6 +22,7 @@ Then we have to create the database with the following commands:
 ```terminal
 sqlite3 eve.sqlite < db/db-script.sql
 sqlite3 eve.sqlite < db/createNames.sql
+sqlite3 eve.sqlite < db/createImages.sql
 ```
 
 ### Train the tensorflow models
