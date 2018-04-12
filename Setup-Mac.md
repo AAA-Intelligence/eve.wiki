@@ -15,16 +15,6 @@ With these in place, we can install the Python dependencies by running the follo
 pip3 install -r bot\requirements.txt
 ```
 
-### Database
-Then we have to create the database with the following commands:
-
-
-```terminal
-sqlite3 eve.sqlite < db/db-script.sql
-sqlite3 eve.sqlite < db/createNames.sql
-sqlite3 eve.sqlite < db/createImages.sql
-```
-
 ### Train the tensorflow models
 Last but not least, the pattern model has to be trained by running the following command:
 
