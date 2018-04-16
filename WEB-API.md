@@ -47,9 +47,8 @@ You can authenticate Users within your application to extend the EVE experience 
 
 **Required:**
  
- ⋅⋅*  `username=[string]`
-
- ⋅⋅* `password=[string]`
+* `username=[string]`
+* `password=[string]`
 
 
 ```sh
