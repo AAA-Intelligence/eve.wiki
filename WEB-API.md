@@ -31,7 +31,9 @@ If your response looks slightly different don't panic. This is probably because 
 
 ## Authentication
 
-EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data. If you find a mistake in the data, then contact us.
+EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data except user registration. 
+
+If you find a mistake in the data, then contact us.
 
 
 ## JSON Schema
@@ -61,6 +63,10 @@ http eve.de/createUser
 ---
 
 ### `POST` create a Bot 
+
+**Authentication**
+
+- [x] Basic Authentication
 
 **URL**
 
