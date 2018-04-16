@@ -1,1 +1,1 @@
-**Before following this guide, please make sure you installed all necessary dependencies as described in the setup guide for your platform.** A list of setup guides can be found [here](/).
+**Before following this guide, please make sure you installed all necessary dependencies as described in the setup guide for your platform.** A list of setup guides can be found [here](Home).
