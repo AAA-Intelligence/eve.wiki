@@ -7,4 +7,4 @@ Setup guides:
 - [macOS](Setup-Mac)
 - [Windows](Setup-Windows)
 
-For training the models if none have been supplied to you, see [Training the models](Training-the-models).
+For training the models -- if none have been supplied to you -- see [Training the models](Training-the-models).
