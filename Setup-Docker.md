@@ -12,7 +12,8 @@ docker build -t eve .
 After the build succeeded, you can create and run a new EVE container using:
 
 ```sh
-docker run -p 8080:8080 eve
+docker create -p 8080:8080 eve | docker start
 ```
 
 EVE will now be available at http://localhost:8080. To create a new account, visit http://localhost:8080/register.
+You can get the id of the created EVE container by executing the `docker ps -a` command.
