@@ -1,3 +1,7 @@
+# Getting Started
+
+Welcome to the EVE Wiki, the Chat-Bot API! This documentation should help you familiarise yourself with the resources available and how to consume them with HTTP requests. Read through the getting started section before you dive in. Most of your problems should be solved just by reading through it.
+
 ### User Registration and Login
 "/createUser" 
 
