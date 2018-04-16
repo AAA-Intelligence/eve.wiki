@@ -37,9 +37,14 @@ EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.or
 ## JSON Schema
 All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This will allow you to programmatically inspect the attributes of that resource and their types.
 
+# Resources
 
 ### User Registration and Login
-"/createUser" 
+
+```sh
+http eve.de/createUser
+```
+
 
 ### create a Bot
 "/createBot"
