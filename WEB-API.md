@@ -5,11 +5,12 @@ Welcome to the EVE Wiki, the Chat-Bot API! This documentation should help you fa
 # Getting Started
 
 Let's make our first API request to the EVE API!
-Open up a terminal and use curl or httpie to make an API request for a resource. In the example below, we're trying to create a User:
+Open up a terminal and use curl or httpie to make an API request for a resource. In the example below, we're trying to get all Profile Images possible for a Bot:
 
 ```sh
-http eve.de/createUser/
+http eve.de/getImages/
 ```
+Here is the response we get:
 
 
 
