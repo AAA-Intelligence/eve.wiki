@@ -1,8 +1,11 @@
-After cloning the repository, we first have to install the following dependencies:
+All commands in this section are meant to be executed with Windows PowerShell.
+
+We first have to install the following dependencies:
 
 - Go 1.10 or newer
 - Python 3.6 or newer
 - GNU make
+- Git
 
 This can be done easily by using the [scoop package manager](https://github.com/lukesampson/scoop).
 To install scoop, run the following commands:
@@ -15,23 +18,27 @@ iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
 After scoop has been installed, the dependencies can be installed as follows:
 
 ```powershell
-scoop install go python make
+scoop install go python make git
 ```
 
-With these in place, we can install the Python dependencies by running the following commands in the root of the repository:
+Now, we have to [setup a a GOPATH as described in the Go wiki](https://github.com/golang/go/wiki/SettingGOPATH).
+Then, we can clone the repository into the GOPATH and `cd` into the repository:
 
 ```powershell
+go get "github.com/AAA-Intelligence/eve"
+cd $env:GOPATH\src\github.com\AAA-Intelligence\eve
+```
+
+With these in place, we can install the Go and Python dependencies by running the following commands in the root of the repository:
+
+```powershell
+make deps
 pip install -r bot\requirements.txt
 ```
-Last but not least, the pattern model has to be trained by running the following command:
+
+Now, the trained `models` and underlying `chat-data` folders have to be moved into the the directory `eve\bot\`.
+With these in place, the bot server can be started:
 
 ```powershell
-python -m bot train-patterns
+make
 ```
-
-----
-
-Missing:
-- Setup GOPATH
-- Install Go dependencies
-- Repository has to be cloned to `$GOPATH/src/github.com/AAA-Intelligence/eve`
