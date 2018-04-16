@@ -12,17 +12,18 @@ http eve.de//getImages?sex=0
 ```
 Here is the response we get:
 ```json
-[{"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"},
-{"ImageID":27,"Gender":0,"Path":"/static/botimages/male002.png"},
-{"ImageID":28,"Gender":0,"Path":"/static/botimages/male003.png"},
-{"ImageID":29,"Gender":0,"Path":"/static/botimages/male004.png"},
-{"ImageID":30,"Gender":0,"Path":"/static/botimages/male005.png"},
-{"ImageID":31,"Gender":0,"Path":"/static/botimages/male006.png"},
-{"ImageID":32,"Gender":0,"Path":"/static/botimages/male007.png"},
-{"ImageID":33,"Gender":0,"Path":"/static/botimages/male008.png"},
-{"ImageID":41,"Gender":0,"Path":"/static/botimages/male016.png"},
-{"ImageID":42,"Gender":0,"Path":"/static/botimages/male017.png"},
-{"ImageID":43,"Gender":0,"Path":"/static/botimages/male018.png"},
+[
+ {"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"},
+ {"ImageID":27,"Gender":0,"Path":"/static/botimages/male002.png"},
+ {"ImageID":28,"Gender":0,"Path":"/static/botimages/male003.png"},
+ {"ImageID":29,"Gender":0,"Path":"/static/botimages/male004.png"},
+ {"ImageID":30,"Gender":0,"Path":"/static/botimages/male005.png"},
+ {"ImageID":31,"Gender":0,"Path":"/static/botimages/male006.png"},
+ {"ImageID":32,"Gender":0,"Path":"/static/botimages/male007.png"},
+ {"ImageID":33,"Gender":0,"Path":"/static/botimages/male008.png"},
+ {"ImageID":41,"Gender":0,"Path":"/static/botimages/male016.png"},
+ {"ImageID":42,"Gender":0,"Path":"/static/botimages/male017.png"},
+ {"ImageID":43,"Gender":0,"Path":"/static/botimages/male018.png"},
 ]
 ```
 
