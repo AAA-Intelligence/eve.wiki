@@ -45,11 +45,11 @@ You can authenticate Users within your application to extend the EVE experience 
 
 **URL Params**
 
-   **Required:**
+**Required:**
  
-   `username=[string]`
+ ⋅⋅*  `username=[string]`
 
-   `password=[string]`
+ ⋅⋅* `password=[string]`
 
 
 ```sh
