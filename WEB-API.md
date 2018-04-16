@@ -208,7 +208,7 @@ http eve.de/getRandomName?sex=0
 
 ---
 
-### `GET` Get all possible Images for a Bot 
+### `GET` All Images
 
 **Authentication**
 
