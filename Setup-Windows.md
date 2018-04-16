@@ -42,3 +42,5 @@ With these in place, the bot server can be started:
 ```powershell
 make
 ```
+
+The bot server is now running at `http://localhost:8080`.
