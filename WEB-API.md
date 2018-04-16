@@ -206,7 +206,8 @@ http eve.de//getImages?sex=0
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
 
-Here is the response we get:
+**Example Response:**
+
 ```json
 [
  {"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"},
