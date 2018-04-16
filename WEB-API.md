@@ -29,9 +29,13 @@ Here is the response we get:
 
 If your response looks slightly different don't panic. This is probably because more data has been added to EVE API since we made this documentation.
 
-# Authentication
+## Authentication
 
 EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data. If you find a mistake in the data, then contact us.
+
+
+## JSON Schema
+All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This will allow you to programmatically inspect the attributes of that resource and their types.
 
 
 ### User Registration and Login
