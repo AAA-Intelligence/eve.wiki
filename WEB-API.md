@@ -45,6 +45,10 @@ All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This wi
 
 You can authenticate Users within your application to extend the EVE experience within your application. To  chat with our EVE Bots you need to be authenticated.
 
+**Authentication**
+
+- [] Basic Authentication
+
 **URL**
 
 ```sh
@@ -88,6 +92,10 @@ http eve.de/createBot
 
 ### `GET` delete a Bot 
 
+**Authentication**
+
+- [x] Basic Authentication
+
 **URL**
 
 ```sh
@@ -111,6 +119,9 @@ http eve.de/deleteBot?bot=0
 
 ### `GET` Get a random Image for the Bot 
 
+**Authentication**
+
+- [x] Basic Authentication
 
 **URL**
 
@@ -154,6 +165,10 @@ http eve.de/getRandomImage?sex=0
 
 ### `GET` Get a random Name for the Bot 
 
+**Authentication**
+
+- [x] Basic Authentication
+
 **URL**
 
 ```sh
@@ -195,6 +210,9 @@ http eve.de/getRandomName?sex=0
 
 ### `GET` Get all possible Images for a Bot 
 
+**Authentication**
+
+- [x] Basic Authentication
 
 **URL**
 ```sh
