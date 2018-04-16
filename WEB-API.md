@@ -39,26 +39,30 @@ All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This wi
 
 # Resources
 
-### User Registration and Login
+### User Registration and Login `POST`
+
+You can authenticate Users within your application to extend the EVE experience within your application. To  chat with our EVE Bots you need to be authenticated.
+
+
 
 ```sh
 http eve.de/createUser
 ```
 
 
-### create a Bot
+### create a Bot `POST`
 "/createBot"
 
-### delete a Bot 
+### delete a Bot `POST`
 "/deleteBot"
 
-### Get a random Name for the Bot
+### Get a random Name for the Bot `GET`
 "/getRandomName"
 
-### Get a random Image for the Bot
+### Get a random Image for the Bot `GET`
 "/getRandomImage"
 
-### Get all possible Images for a Bot
+### Get all possible Images for a Bot `GET`
 "/getImages"
 
 "/ws"
