@@ -80,8 +80,26 @@ http eve.de/createBot
 
 ---
 
-### `POST` delete a Bot 
-"/deleteBot"
+### `GET` delete a Bot 
+
+**URL**
+
+```sh
+http eve.de/deleteBot
+```
+
+Example:
+
+```sh
+http eve.de/deleteBot?bot=0
+```
+
+
+**URL Params**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bot=[integer]`
 
 ---
 
