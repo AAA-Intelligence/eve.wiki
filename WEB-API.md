@@ -254,3 +254,7 @@ http eve.de//getImages?sex=0
 ```
 
 Sex has to be either 0 (Man) or 1 (Woman).
+
+# Send a Message
+
+To send a message there exists two options. Through an http request or an WebSocket implementation. 
