@@ -103,7 +103,7 @@ http eve.de/deleteBot?bot=0
 
 ---
 
-### `GET` Get a random Name for the Bot 
+### `GET` Get a random Image for the Bot 
 
 
 **URL**
@@ -116,6 +116,48 @@ http eve.de/getRandomImage
 
 ```sh
 http eve.de/getRandomImage?sex=0
+```
+
+
+**URL Params**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
+
+**Example Response:**
+
+```json
+{
+ "ImageID":14,
+ "Gender":1,
+ "Path":"/static/botimages/female014.png"
+}
+```
+
+```json
+{
+ "ImageID":51,
+ "Gender":0,
+ "Path":"/static/botimages/male026.png"
+}
+```
+
+
+---
+
+### `GET` Get a random Name for the Bot 
+
+**URL**
+
+```sh
+http eve.de/getRandomName
+```
+
+**Example Request:**
+
+```sh
+http eve.de/getRandomName?sex=0
 ```
 
 
@@ -143,17 +185,40 @@ http eve.de/getRandomImage?sex=0
 }
 ```
 
-
----
-
-### `GET` Get a random Image for the Bot 
-"/getRandomImage"
-
 ---
 
 ### `GET` Get all possible Images for a Bot 
-"/getImages"
 
----
 
-"/ws"
+**URL**
+```sh
+http eve.de//getImages
+```
+
+**Example Request:**
+
+```sh
+http eve.de//getImages?sex=0
+```
+**URL Params**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
+
+Here is the response we get:
+```json
+[
+ {"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"},
+ {"ImageID":27,"Gender":0,"Path":"/static/botimages/male002.png"},
+ {"ImageID":28,"Gender":0,"Path":"/static/botimages/male003.png"},
+ {"ImageID":29,"Gender":0,"Path":"/static/botimages/male004.png"},
+ {"ImageID":30,"Gender":0,"Path":"/static/botimages/male005.png"},
+ {"ImageID":31,"Gender":0,"Path":"/static/botimages/male006.png"},
+ {"ImageID":32,"Gender":0,"Path":"/static/botimages/male007.png"},
+ {"ImageID":33,"Gender":0,"Path":"/static/botimages/male008.png"},
+ {"ImageID":41,"Gender":0,"Path":"/static/botimages/male016.png"},
+ {"ImageID":42,"Gender":0,"Path":"/static/botimages/male017.png"},
+ {"ImageID":43,"Gender":0,"Path":"/static/botimages/male018.png"},
+]
+```
