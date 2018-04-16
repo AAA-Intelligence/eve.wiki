@@ -48,6 +48,7 @@ You can authenticate Users within your application to extend the EVE experience 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`username=[string]`
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`password=[string]`
 
 
