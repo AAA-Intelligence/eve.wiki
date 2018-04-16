@@ -43,7 +43,12 @@ All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This wi
 
 You can authenticate Users within your application to extend the EVE experience within your application. To  chat with our EVE Bots you need to be authenticated.
 
+**URL Params**
 
+   **Required:**
+ 
+   `username=[string]`
+   `password=[string]`
 
 ```sh
 http eve.de/createUser
