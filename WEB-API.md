@@ -221,13 +221,13 @@ Sex has to be either 0 (Man) or 1 (Woman).
 
 **URL**
 ```sh
-http eve.de//getImages
+http eve.de/getImages
 ```
 
 **Example Request:**
 
 ```sh
-http eve.de//getImages?sex=0
+http eve.de/getImages?sex=0
 ```
 **URL Params**
 
