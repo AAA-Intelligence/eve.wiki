@@ -47,7 +47,7 @@ You can authenticate Users within your application to extend the EVE experience 
 
 **Authentication**
 
-- [] Basic Authentication
+- [ ] Basic Authentication
 
 **URL**
 
