@@ -45,7 +45,7 @@ You can authenticate Users within your application to extend the EVE experience 
 
 **URL Params**
 
-**Required:**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
  
 * `username=[string]`
 * `password=[string]`
