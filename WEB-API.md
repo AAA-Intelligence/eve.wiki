@@ -88,6 +88,8 @@ http eve.de/createBot
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
 
+A random name and image can be generated thorough "http eve.de/getRandomImage" and "http eve.de/getRandomName". For more information about these requests scroll down. Sex has to be either 0 (Man) or 1 (Woman).
+
 ---
 
 ### `GET` delete a Bot 
@@ -142,6 +144,8 @@ http eve.de/getRandomImage?sex=0
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
 
+Sex has to be either 0 (Man) or 1 (Woman).
+
 **Example Response:**
 
 ```json
@@ -181,7 +185,6 @@ http eve.de/getRandomName
 http eve.de/getRandomName?sex=0
 ```
 
-
 **URL Params**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
@@ -205,6 +208,8 @@ http eve.de/getRandomName?sex=0
  "Gender":1
 }
 ```
+
+Sex has to be either 0 (Man) or 1 (Woman).
 
 ---
 
@@ -247,3 +252,5 @@ http eve.de//getImages?sex=0
  {"ImageID":43,"Gender":0,"Path":"/static/botimages/male018.png"},
 ]
 ```
+
+Sex has to be either 0 (Man) or 1 (Woman).
