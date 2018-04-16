@@ -58,6 +58,8 @@ http eve.de/createUser
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`password=[string]`
 
 
+---
+
 ### `POST` create a Bot 
 
 **URL**
@@ -76,16 +78,26 @@ http eve.de/createBot
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
 
+---
+
 ### `POST` delete a Bot 
 "/deleteBot"
+
+---
 
 ### `GET` Get a random Name for the Bot 
 "/getRandomName"
 
+---
+
 ### `GET` Get a random Image for the Bot 
 "/getRandomImage"
 
+---
+
 ### `GET` Get all possible Images for a Bot 
 "/getImages"
+
+---
 
 "/ws"
