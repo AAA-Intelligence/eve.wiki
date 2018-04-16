@@ -1,9 +1,19 @@
-### GET /indexHandler
+### User Registration and Login
+"/createUser" 
 
-### GET /registerHandler
+### create a Bot
+"/createBot"
 
-### POST/createBot
+### delete a Bot 
+"/deleteBot"
 
-### GET /getRandomName
+### Get a random Name for the Bot
+"/getRandomName"
 
-### /webSocket
+### Get a random Image for the Bot
+"/getRandomImage"
+
+### Get all possible Images for a Bot
+"/getImages"
+
+"/ws"
