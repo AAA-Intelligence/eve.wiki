@@ -1,6 +1,7 @@
 Requirements:
 - A local copy of EVE
-- Trained models must exist in eve/bot/models (see [Training the models](Training-the-models) for further information)
+- Trained models must exist in `eve/bot/models/` (see [Training the models](Training-the-models) for further information)
+- The chat vocabulary used for training the models must be available in `eve/chat-data/`
 
 To setup and run EVE using Docker, first install Docker for your platform [as described in the Docker guidelines](https://docs.docker.com/install/). Then cd into the EVE directory and build the Docker image with:
 
