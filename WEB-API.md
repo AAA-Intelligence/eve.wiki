@@ -88,7 +88,7 @@ http eve.de/createBot
 http eve.de/deleteBot
 ```
 
-Example:
+**Example Request:**
 
 ```sh
 http eve.de/deleteBot?bot=0
@@ -104,7 +104,45 @@ http eve.de/deleteBot?bot=0
 ---
 
 ### `GET` Get a random Name for the Bot 
-"/getRandomName"
+
+
+**URL**
+
+```sh
+http eve.de/getRandomImage
+```
+
+**Example Request:**
+
+```sh
+http eve.de/getRandomImage?sex=0
+```
+
+
+**URL Params**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sex=[integer]`
+
+**Example Response:**
+
+```json
+{
+ "ID":495,
+ "Text":"Max",
+ "Gender":0
+}
+```
+
+```json
+{
+ "ID":248,
+ "Text":"Lydia",
+ "Gender":1
+}
+```
+
 
 ---
 
