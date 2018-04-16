@@ -36,7 +36,7 @@ make deps
 pip install -r bot\requirements.txt
 ```
 
-Now, the trained `models` and underlying `chat-data` folders have to be moved into the the directory `eve\bot\`.
+Now, the trained `models` and underlying `chat-data` folders have to be moved into the the directory `eve\bot\`. If these have not been supplied to you, see [Training-the-models] for further information.
 With these in place, the bot server can be started:
 
 ```powershell
