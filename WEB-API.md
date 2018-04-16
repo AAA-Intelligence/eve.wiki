@@ -8,7 +8,7 @@ Let's make our first API request to the EVE API!
 Open up a terminal and use curl or httpie to make an API request for a resource. In the example below, we're trying to get all Profile Images possible for a Bot:
 
 ```sh
-http eve.de//getImages?sex=0
+http eve.de/getImages?sex=0
 ```
 Here is the response we get:
 ```json
