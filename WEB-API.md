@@ -311,3 +311,7 @@ Your json request has to be in the following format:
 ```text
 Was ist mit mir?
 ```
+
+---
+
+### `WebSocket` Send and Receive a Message via WebSocket
