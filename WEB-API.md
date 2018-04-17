@@ -81,6 +81,23 @@ You can authenticate Users within your application to extend the EVE experience 
 http://localhost:8080/createUser
 ```
 
+**Example Request**
+
+```javascript
+$.ajax({
+  url: "http://localhost:8080/createUser",
+  dataType: "json",
+  data : { 
+    username : "Max Mustermann",
+    password : "secret_password"
+  },
+  type : "POST",
+  success : function(r) {
+    console.log(r);
+  }
+});
+```
+
 **URL Params**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
@@ -102,6 +119,24 @@ http://localhost:8080/createUser
 
 ```sh
 http://localhost:8080/createBot
+```
+
+**Example Request**
+
+```javascript
+$.ajax({
+  url: "http://localhost:8080/getImages?sex=0",
+  dataType: "json",
+  data : { 
+    nameID : 1,
+    imageID : 10,
+    sex : 1
+  },
+  type : "POST",
+  success : function(r) {
+    console.log(r);
+  }
+});
 ```
 
 **URL Params**
@@ -130,10 +165,17 @@ A random name and image can be generated thorough "http eve.de/getRandomImage" a
 http://localhost:8080/deleteBot
 ```
 
-**Example Request:**
+**Example Request**
 
-```sh
-http://localhost:8080/deleteBot?bot=0
+```javascript
+$.ajax({
+  url: "http://localhost:8080/deleteBot?bot=1",
+  dataType: "json",
+  type : "GET",
+  success : function(r) {
+    console.log(r);
+  }
+});
 ```
 
 
@@ -157,10 +199,17 @@ http://localhost:8080/deleteBot?bot=0
 http://localhost:8080/getRandomImage
 ```
 
-**Example Request:**
+**Example Request**
 
-```sh
-http eve.de/getRandomImage?sex=0
+```javascript
+$.ajax({
+  url: "http://localhost:8080/getRandomImage?sex=0",
+  dataType: "json",
+  type : "GET",
+  success : function(r) {
+    console.log(r);
+  }
+});
 ```
 
 
@@ -205,10 +254,17 @@ Sex has to be either 0 (Man) or 1 (Woman).
 http://localhost:8080/getRandomName
 ```
 
-**Example Request:**
+**Example Request**
 
-```sh
-http eve.de/getRandomName?sex=0
+```javascript
+$.ajax({
+  url: "http://localhost:8080/getRandomName?sex=0",
+  dataType: "json",
+  type : "GET",
+  success : function(r) {
+    console.log(r);
+  }
+});
 ```
 
 **URL Params**
@@ -250,10 +306,17 @@ Sex has to be either 0 (Man) or 1 (Woman).
 http://localhost:8080/getImages
 ```
 
-**Example Request:**
+**Example Request**
 
-```sh
-http eve.de/getImages?sex=0
+```javascript
+$.ajax({
+  url: "http://localhost:8080/getImages?sex=0",
+  dataType: "json",
+  type : "GET",
+  success : function(r) {
+    console.log(r);
+  }
+});
 ```
 **URL Params**
 
