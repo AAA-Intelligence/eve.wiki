@@ -19,6 +19,9 @@ $.ajax({
   url: "http://localhost:8080/getImages?sex=0",
   dataType: "json",
   type : "GET",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   success : function(r) {
     console.log(r);
   }
@@ -132,6 +135,9 @@ $.ajax({
     imageID : 10,
     sex : 1
   },
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   type : "POST",
   success : function(r) {
     console.log(r);
@@ -172,6 +178,9 @@ $.ajax({
   url: "http://localhost:8080/deleteBot?bot=1",
   dataType: "json",
   type : "GET",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   success : function(r) {
     console.log(r);
   }
@@ -206,6 +215,9 @@ $.ajax({
   url: "http://localhost:8080/getRandomImage?sex=0",
   dataType: "json",
   type : "GET",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   success : function(r) {
     console.log(r);
   }
@@ -261,6 +273,9 @@ $.ajax({
   url: "http://localhost:8080/getRandomName?sex=0",
   dataType: "json",
   type : "GET",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   success : function(r) {
     console.log(r);
   }
@@ -313,6 +328,9 @@ $.ajax({
   url: "http://localhost:8080/getImages?sex=0",
   dataType: "json",
   type : "GET",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   success : function(r) {
     console.log(r);
   }
@@ -373,6 +391,9 @@ $.ajax({
   },
   contentType: "application/json; charset=utf-8",
   type : "POST",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
   success : function(r) {
     console.log(r);
   }
@@ -382,14 +403,6 @@ $.ajax({
 curl -H "Content-Type: application/json" -X POST -d '{"message":"here your message","bot":0}' http://localhost:8080/messageApi
 ```
 
-Your json request has to be in the following format:
-
-```json
-{
-  "message":"Hallo",
-  "bot":1
-}
-```
 
 **URL Params**
 
