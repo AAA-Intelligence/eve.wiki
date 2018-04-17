@@ -5,7 +5,7 @@ Welcome to the EVE Wiki, the Chat-Bot API! This documentation should help you fa
 # Getting Started
 
 Let's make our first API request to the EVE API!
-Open up a javascript file and use [the jQuery $.ajax() function to perform an asynchronous HTTP request for a resource](https://www.sitepoint.com/use-jquerys-ajax-function/). In the example below, we're trying to get all Profile Images possible for a Bot:
+Open up a javascript file and use the jQuery[ $.ajax()](https://www.sitepoint.com/use-jquerys-ajax-function/) function to perform an asynchronous HTTP request for a resource. In the example below, we're trying to get all Profile Images possible for a Bot:
 
 **URL**
 
