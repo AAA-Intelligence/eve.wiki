@@ -272,6 +272,8 @@ To send a message there exists two options. Through an http request or an WebSoc
 
 ### `POST` Send and Receive a Message via Request
 
+If you send your message via request be careful to make an json request.
+
 **Authentication**
 
 - [x] Basic Authentication
@@ -283,10 +285,16 @@ http eve.de/messageApi
 
 **Example Request**
 
+```sh
+curl -H "Content-Type: application/json" -X POST -d '{"message":"here your message","bot":0}' http://localhost:8080/messageApi
+```
+
+Your json request has to be in the following format:
+
 ```json
 {
-"message":"Hallo",
-"bot":1
+  "message":"Hallo",
+  "bot":1
 }
 ```
 
@@ -295,6 +303,7 @@ http eve.de/messageApi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`message=[string]`
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bot=[integer]`
 
 **Example Response:**
