@@ -285,8 +285,8 @@ http eve.de/messageApi
 
 ```json
 {
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"message":"Hallo",
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"bot":1
+"message":"Hallo",
+"bot":1
 }
 ```
 
@@ -300,7 +300,5 @@ http eve.de/messageApi
 **Example Response:**
 
 ```text
-[
- {"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"}
-]
+Was ist mit mir?
 ```
