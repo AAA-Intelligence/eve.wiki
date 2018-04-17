@@ -8,7 +8,7 @@ Let's make our first API request to the EVE API!
 Open up a terminal and use curl or httpie to make an API request for a resource. In the example below, we're trying to get all Profile Images possible for a Bot:
 
 ```sh
-http eve.de/getImages?sex=0
+http://localhost:8080/getImages?sex=0
 ```
 Here is the response we get:
 ```json
@@ -63,7 +63,7 @@ You can authenticate Users within your application to extend the EVE experience 
 **URL**
 
 ```sh
-http eve.de/createUser
+http://localhost:8080/createUser
 ```
 
 **URL Params**
@@ -86,7 +86,7 @@ http eve.de/createUser
 **URL**
 
 ```sh
-http eve.de/createBot
+http://localhost:8080/createBot
 ```
 
 **URL Params**
@@ -112,13 +112,13 @@ A random name and image can be generated thorough "http eve.de/getRandomImage" a
 **URL**
 
 ```sh
-http eve.de/deleteBot
+http://localhost:8080/deleteBot
 ```
 
 **Example Request:**
 
 ```sh
-http eve.de/deleteBot?bot=0
+http://localhost:8080/deleteBot?bot=0
 ```
 
 
@@ -139,7 +139,7 @@ http eve.de/deleteBot?bot=0
 **URL**
 
 ```sh
-http eve.de/getRandomImage
+http://localhost:8080/getRandomImage
 ```
 
 **Example Request:**
@@ -187,7 +187,7 @@ Sex has to be either 0 (Man) or 1 (Woman).
 **URL**
 
 ```sh
-http eve.de/getRandomName
+http://localhost:8080/getRandomName
 ```
 
 **Example Request:**
@@ -232,7 +232,7 @@ Sex has to be either 0 (Man) or 1 (Woman).
 
 **URL**
 ```sh
-http eve.de/getImages
+http://localhost:8080/getImages
 ```
 
 **Example Request:**
@@ -280,7 +280,7 @@ If you send your message via request be careful to make an json request.
 
 **URL**
 ```sh
-http eve.de/messageApi
+http://localhost:8080/messageApi
 ```
 
 **Example Request**
