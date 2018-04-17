@@ -281,6 +281,15 @@ To send a message there exists two options. Through an http request or an WebSoc
 http eve.de/messageApi
 ```
 
+**Example Request**
+
+```json
+{
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"message":"Hallo",
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"bot":1
+}
+```
+
 **URL Params**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
@@ -290,9 +299,8 @@ http eve.de/messageApi
 
 **Example Response:**
 
-```json
+```text
 [
  {"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"}
 ]
 ```
-
