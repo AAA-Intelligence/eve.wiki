@@ -266,6 +266,33 @@ http eve.de/getImages?sex=0
 
 Sex has to be either 0 (Man) or 1 (Woman).
 
-# Send a Message
+# Chat with our Bots
 
 To send a message there exists two options. Through an http request or an WebSocket implementation. 
+
+### `POST` Send and Receive a Message via Request
+
+**Authentication**
+
+- [x] Basic Authentication
+
+**URL**
+```sh
+http eve.de/messageApi
+```
+
+**URL Params**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Required:**
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`message=[string]`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bot=[integer]`
+
+**Example Response:**
+
+```json
+[
+ {"ImageID":26,"Gender":0,"Path":"/static/botimages/male001.png"}
+]
+```
+
