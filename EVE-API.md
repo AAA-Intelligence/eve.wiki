@@ -83,7 +83,7 @@ All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This wi
   * GET a random image for the bot
   * GET all possible images
 * GET Delete a bot
-* GET Chat via Request
+* POST Chat via Request
 * Chat via Websocket
 
 Our web API consists of several functions. An integral part of EVE is the creation of a bot. There you can select name, gender and a profile picture of the bot. But the most important part of EVE is the chat with the bot. With our EVE API, you can chat via a websocket or HTTP requests. But more later.
