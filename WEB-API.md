@@ -363,6 +363,21 @@ http://localhost:8080/messageApi
 
 **Example Request**
 
+```javascript
+$.ajax({
+  url: "http://localhost:8080/createUser",
+  dataType: "json",
+  data : { 
+    message : "Max Mustermann",
+    bot : "secret_password"
+  },
+  contentType: "application/json; charset=utf-8",
+  type : "POST",
+  success : function(r) {
+    console.log(r);
+  }
+});
+```
 ```sh
 curl -H "Content-Type: application/json" -X POST -d '{"message":"here your message","bot":0}' http://localhost:8080/messageApi
 ```
