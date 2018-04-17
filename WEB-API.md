@@ -39,6 +39,17 @@ If you find a mistake in the data, then contact us.
 ## JSON Schema
 All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This will allow you to programmatically inspect the attributes of that resource and their types.
 
+## Features
+
+* User Registration
+* Create a Bot
+* * Get a random name for the bot
+* * Get a random image for the bot
+* * Get all possible images
+* Delete a bot
+* Chat via Request
+* Chat via Websocket
+
 # Resources
 
 ### `POST` User Registration and Login 
