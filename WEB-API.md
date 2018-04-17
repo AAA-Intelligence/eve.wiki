@@ -41,13 +41,13 @@ All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This wi
 
 ## Features
 
-* User Registration
-* Create a Bot
-  * Get a random name for the bot
-  * Get a random image for the bot
-  * Get all possible images
-* Delete a bot
-* Chat via Request
+* POST User Registration
+* POST Create a Bot
+  * GET a random name for the bot
+  * GET a random image for the bot
+  * GET all possible images
+* GET Delete a bot
+* GET Chat via Request
 * Chat via Websocket
 
 # Resources
