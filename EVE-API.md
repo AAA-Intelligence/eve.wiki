@@ -384,11 +384,11 @@ Sex has to be either 0 (Man) or 1 (Woman).
 
 # Chat with our Bots
 
-To send a message there exists two options. Through an http request or an WebSocket implementation. 
+There are two ways to send a message to our EVE Bot. Either via an HTTP request or via a WebSocket. We recommend using a WebSocket to ensure the best user experience.
 
 ### `POST` Send and Receive a Message via Request
 
-If you send your message via request be careful to make an json request.
+If you are communicating with our EVE bots over HTTP requests, be careful to use the correct JSON format.
 
 **Authentication**
 
