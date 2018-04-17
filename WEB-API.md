@@ -49,7 +49,7 @@ If your response looks slightly different don't panic. This is probably because 
 
 ## Authentication
 
-EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data. Use your credentials that you entered during registration to authenticate yourself:
+EVE API is a completely open API. To ensure some safety aspects [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data. Use your credentials that you entered during registration to authenticate yourself:
 
 ```javascript
 $.ajax({
@@ -65,11 +65,13 @@ $.ajax({
 });
 ```
 
+Scroll down to find out how to register for EVE!
+
 If you find a mistake in the data, then contact us.
 
 
 ## JSON Schema
-All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This will allow you to programmatically inspect the attributes of that resource and their types.
+All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This will allow you to programmatically inspect the attributes of that resource and their types. JSON is easy to read and easy to write. 
 
 ## Features
 
@@ -81,6 +83,10 @@ All resources support [JSON Schema](https://en.wikipedia.org/wiki/JSON). This wi
 * GET Delete a bot
 * GET Chat via Request
 * Chat via Websocket
+
+Our web API consists of several functions. An integral part of EVE is the creation of a bot. There you can select name, gender and a profile picture of the bot. But the most important part of EVE is the chat with the bot. With our EVE API, you can chat via a websocket or HTTP requests. But more later.
+
+Let's start!
 
 # Resources
 
