@@ -49,7 +49,21 @@ If your response looks slightly different don't panic. This is probably because 
 
 ## Authentication
 
-EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data except user registration. 
+EVE API is a completely open API. [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) is required to query and get data. Use your credentials that you entered during registration to authenticate yourself:
+
+```javascript
+$.ajax({
+  url: "something",
+  dataType: "json",
+  type : "GET",
+  headers: {
+    "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
+  },
+  success : function(r) {
+    console.log(r);
+  }
+});
+```
 
 If you find a mistake in the data, then contact us.
 
