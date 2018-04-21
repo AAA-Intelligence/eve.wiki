@@ -22,6 +22,7 @@ $.ajax({
   dataType: "json",
   type : "GET",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -59,6 +60,7 @@ $.ajax({
   dataType: "json",
   type : "GET",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -66,6 +68,9 @@ $.ajax({
   }
 });
 ```
+Another option is to authenticate via session cookie.
+See [Login](#Login)
+
 
 Scroll down to find out how to register for EVE!
 
@@ -158,6 +163,7 @@ $.ajax({
     sex : 1
   },
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   type : "POST",
@@ -201,6 +207,7 @@ $.ajax({
   dataType: "json",
   type : "GET",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -238,6 +245,7 @@ $.ajax({
   dataType: "json",
   type : "GET",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -296,6 +304,7 @@ $.ajax({
   dataType: "json",
   type : "GET",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -351,6 +360,7 @@ $.ajax({
   dataType: "json",
   type : "GET",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -414,6 +424,7 @@ $.ajax({
   contentType: "application/json; charset=utf-8",
   type : "POST",
   headers: {
+    // most browsers do this automatically
     "Authorization": "Basic " + btoa(USERNAME + ":" + PASSWORD)
   },
   success : function(r) {
@@ -443,3 +454,43 @@ Was ist mit mir?
 ---
 
 ### `WebSocket` Send and Receive a Message via WebSocket
+
+**Authentication**
+
+- [x] Basic Authentication / Session key (for Safari)
+
+**URL**
+```sh
+http://localhost:8080/ws
+```
+
+**Example**
+First you need to establish a WebSocket connection to the server:
+
+```JavaScript
+var conn = new WebSocket("ws://" + document.location.host + "/ws");
+```
+
+Next we create a listener to read incomming messages from the server.
+The answers are sent as plain text.
+
+```JavaScript
+conn.onmessage = function (evt) {
+    var messages = evt.data;
+    console.log(message);
+    // handle message
+};
+```
+
+At last we send a message to the server via the WebSocket.
+Every request needs a message text and the id of the bot, which we want to send the message to.
+
+```JavaScript
+var request = {
+    "message": "Test message",
+    "bot": botID
+}
+conn.send(JSON.stringify(request));
+```
+
+If everything works correct you should see the bot answer printed to the console.
