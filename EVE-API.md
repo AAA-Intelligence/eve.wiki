@@ -465,7 +465,8 @@ http://localhost:8080/ws
 ```
 
 **Example**
-First you need to establish a WebSocket connection to the server:
+
+First we need to establish a WebSocket connection to the server:
 
 ```JavaScript
 var conn = new WebSocket("ws://" + document.location.host + "/ws");
