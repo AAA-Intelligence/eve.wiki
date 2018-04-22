@@ -1,6 +1,6 @@
 Welcome to the EVE wiki!
 
-[Web API Documentation](WEB-API)
+[Web API Documentation](EVE-API)
 
 Setup guides:
 - [Docker](Setup-Docker)
